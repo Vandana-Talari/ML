@@ -1,5 +1,4 @@
-#Load a dataset, calculate descriptive summary statistics, create visualizations using different graphs, and identify potential features and target variables
-
+#Load a csv dataset. Handle misaing values, inconsistent formatting and outliers
 import pandas as pd
 import numpy as np
 import requests
